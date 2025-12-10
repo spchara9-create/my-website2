@@ -1,0 +1,80 @@
+/* 3. Comment out existing li styling */
+/*
+li {
+    background: red;
+    padding: 10px;
+}
+*/
+
+/* 2. Skip to content link */
+.skip {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: yellow;
+    padding: 8px;
+}
+.skip:focus {
+    top: 10px;
+}
+
+/* 4. Style nav */
+nav {
+    display: inline-block;
+    width: 80%;
+    background-color: #ddd;
+    padding: 10px;
+}
+
+/* 5. Descendent selector (chỉ ảnh trong nav) */
+nav img {
+    width: 10%;
+}
+
+/* 6. Style grid class: two columns */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* 7. Descendent selector: ảnh trong grid width 100% */
+.grid img {
+    width: 100%;
+}
+
+/* 8. Adjust grid again (justify, align, row-gap) */
+.grid {
+    justify-content: space-around;
+    align-items: start;
+    row-gap: 30px;
+}
+
+/* 9. Style flex class */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+body {
+    font-family: Arial;
+    font-size: 18px;
+}
+
+header {
+    background-color: #cce5ff;
+    padding: 15px;
+}
+
+main {
+    background-color: #f8f8f8;
+    padding: 15px;
+}
+
+footer {
+    background-color: #ddd;
+    padding: 10px;
+    text-align: center;
+}
